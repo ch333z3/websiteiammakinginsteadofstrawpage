@@ -2,7 +2,7 @@
   $to_email = 'terrancemephesto1@gmail.com';
   $subject = 'YOOOO YOU GOT A THING.... CHECK IT OUT';
   $message = $_POST['usrsub'];
-  mail($to_email, $subject, $message);
+  mail($to_email, $subject, $usrsub);
 
   header('Location: /');
 
